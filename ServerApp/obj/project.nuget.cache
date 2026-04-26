@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "rnAm8MrdBVg=",
+  "success": true,
+  "projectFilePath": "/Users/Hong/Projects/Lab/Microsoft/FullStack(Coursera)/FullStackApp/ServerApp/ServerApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/Hong/.nuget/packages/microsoft.aspnetcore.openapi/10.0.1/microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "/Users/Hong/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
